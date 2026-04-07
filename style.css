@@ -1,0 +1,77 @@
+/* 標準のサイズ */
+body {
+  font-size: 16px;
+  transition: font-size 0.3s; /* ふわっと変わるように */
+}
+
+/* 「大きく」ボタンが押された時のサイズ */
+body.is-font-large {
+  font-size: 20px; /* お好みの大きさに調整してください */
+}
+
+header {
+  background-color: rgb(194, 235, 255);
+}
+.l-header__inner {
+  padding: 8px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+.p-font-control {
+  background-color: #fff;
+  padding: 8px 16px;
+  border-radius: 5px;
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+}
+
+.p-font-control__btns {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.p-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.p-logo__icon {
+  width: 60px;
+  height: 60px;
+}
+
+.c-button {
+  background-color: antiquewhite;
+  padding: 4px 8px;
+  border-radius: 5px;
+}
+
+.c-button:hover {
+  scale: 1.1;
+}
+
+.l-section {
+  display: flex;
+  justify-content: center;
+}
+
+.l-inner {
+  width: 100%; 
+  max-width: 600px;
+  padding-inline: 20px;
+  margin-inline: auto;
+  box-sizing: border-box;
+}
+
+.p-evacuation__card {
+  padding: 10px;
+}
+
